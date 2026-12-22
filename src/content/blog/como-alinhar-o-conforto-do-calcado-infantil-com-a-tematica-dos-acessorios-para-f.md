@@ -2,7 +2,7 @@
 title: "Como alinhar o conforto do calçado infantil com a temática dos acessórios para festas infantis"
 description: "Descubra como encontrar sapatinhos infantis confortáveis e temáticos para festas. Explore critérios de compra e dicas valiosas neste guia detalhado."
 pubDate: "2026-12-22"
-heroImage: "/images/como-alinhar-o-conforto-do-calcado-infantil-com-a-tematica-dos-acessorios-para-f.jpg"
+heroImage: "https://images.pexels.com/photos/35119986/pexels-photo-35119986.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sapatinhos infantis"
   - "acessórios festa criança"

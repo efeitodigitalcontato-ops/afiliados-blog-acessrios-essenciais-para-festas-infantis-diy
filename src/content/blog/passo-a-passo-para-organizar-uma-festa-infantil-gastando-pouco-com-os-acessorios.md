@@ -2,7 +2,7 @@
 title: "Passo a passo para organizar uma festa infantil gastando pouco com os acessórios para festas infantis certos"
 description: "Planeje uma festa infantil econômica e divertida com dicas essenciais para escolher os acessórios certos. Economize sem perder a magia!"
 pubDate: "2026-12-22"
-heroImage: "/images/passo-a-passo-para-organizar-uma-festa-infantil-gastando-pouco-com-os-acessorios.jpg"
+heroImage: "https://images.pexels.com/photos/41073908/pexels-photo-41073908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festa infantil econômica"
   - "acessórios de festas infantis"

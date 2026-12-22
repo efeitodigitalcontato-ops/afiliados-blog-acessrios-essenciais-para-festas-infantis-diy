@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre a durabilidade dos acessórios para festas infantis que ninguém te conta"
 description: "Descubra os mitos e verdades sobre acessórios para festas infantis que garantem a durabilidade do seu evento. Saiba o que realmente importa antes de comprar."
 pubDate: "2026-12-22"
-heroImage: "/images/mitos-e-verdades-sobre-a-durabilidade-dos-acessorios-para-festas-infantis-que-ni.jpg"
+heroImage: "https://images.pexels.com/photos/12689152/pexels-photo-12689152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "decorações infantis"
   - "balões para festas"

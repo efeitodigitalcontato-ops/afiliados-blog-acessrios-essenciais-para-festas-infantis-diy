@@ -2,7 +2,7 @@
 title: "Qual o limite entre exagero e estilo ao misturar tênis infantil e acessórios para festas infantis?"
 description: "Descubra como equilibrar estilo e exagero ao misturar tênis infantis com acessórios festivos. Nossas dicas ajudam você a tomar decisões informadas sobre o melhor look para seu pequeno."
 pubDate: "2026-12-22"
-heroImage: "/images/qual-o-limite-entre-exagero-e-estilo-ao-misturar-tenis-infantil-e-acessorios-par.jpg"
+heroImage: "https://images.pexels.com/photos/4409297/pexels-photo-4409297.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "estilo infantil"
   - "tênis infantil"

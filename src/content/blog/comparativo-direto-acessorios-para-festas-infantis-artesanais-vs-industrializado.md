@@ -2,7 +2,7 @@
 title: "Comparativo direto: acessórios para festas infantis artesanais vs. industrializados, qual vale mais a pena?"
 description: "Descubra qual é melhor para sua festa infantil: acessórios artesanais ou industrializados. Analisamos vantagens e desvantagens com dicas práticas."
 pubDate: "2026-12-22"
-heroImage: "/images/comparativo-direto-acessorios-para-festas-infantis-artesanais-vs-industrializado.jpg"
+heroImage: "https://images.pexels.com/photos/1682454/pexels-photo-1682454.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "acessórios infantis"
   - "festa de aniversário"

@@ -2,7 +2,7 @@
 title: "Análise exclusiva: os acessórios para festas infantis que prometem dominar as tendências deste ano"
 description: "Descubra os acessórios para festas infantis que estão fazendo sucesso em 2023. Análise detalhada com dicas e orientações práticas."
 pubDate: "2026-12-22"
-heroImage: "/images/analise-exclusiva-os-acessorios-para-festas-infantis-que-prometem-dominar-as-ten.jpg"
+heroImage: "https://images.pexels.com/photos/10336808/pexels-photo-10336808.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festas-infantis"
   - "decoração-festas"

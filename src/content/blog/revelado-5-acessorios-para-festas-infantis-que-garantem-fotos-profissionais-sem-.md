@@ -2,7 +2,7 @@
 title: "Revelado: 5 acessórios para festas infantis que garantem fotos profissionais sem gastar uma fortuna"
 description: "Descubra os cinco acessórios essenciais para garantir fotos profissionais em festas infantis sem gastar demais. Aprenda dicas e conselhos importantes."
 pubDate: "2026-12-22"
-heroImage: "/images/revelado-5-acessorios-para-festas-infantis-que-garantem-fotos-profissionais-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/10336806/pexels-photo-10336806.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "acessórios fotográficos"
   - "festa infantil"

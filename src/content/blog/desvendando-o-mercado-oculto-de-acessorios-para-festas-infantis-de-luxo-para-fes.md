@@ -2,7 +2,7 @@
 title: "Desvendando o mercado oculto de acessórios para festas infantis de luxo para festas infantis"
 description: "Desvendando o mundo fascinante dos acessórios para festas infantis de luxo. Descubra as marcas premium e aprenda a fazer escolhas informadas."
 pubDate: "2026-12-22"
-heroImage: "/images/desvendando-o-mercado-oculto-de-acessorios-para-festas-infantis-de-luxo-para-fes.jpg"
+heroImage: "https://images.pexels.com/photos/27176026/pexels-photo-27176026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festa infantil"
   - "acessórios luxuosos"

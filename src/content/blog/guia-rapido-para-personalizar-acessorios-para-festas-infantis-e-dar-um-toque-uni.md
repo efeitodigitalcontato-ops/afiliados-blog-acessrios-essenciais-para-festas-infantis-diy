@@ -2,7 +2,7 @@
 title: "Guia rápido para personalizar acessórios para festas infantis e dar um toque único ao evento"
 description: "Dê um toque único à festa infantil com nossas dicas para personalização de acessórios. Descubra como escolher os melhores itens e evite erros comuns."
 pubDate: "2026-12-22"
-heroImage: "/images/guia-rapido-para-personalizar-acessorios-para-festas-infantis-e-dar-um-toque-uni.jpg"
+heroImage: "https://images.pexels.com/photos/40435903/pexels-photo-40435903.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "personalização_de_festas_infantis"
   - "decoração_de_festa_infantil"

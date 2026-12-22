@@ -2,7 +2,7 @@
 title: "Cinco razões pelas quais os acessórios para festas infantis mudaram completamente o rumo das comemorações"
 description: "Descubra como os acessórios para festas infantis estão transformando as comemorações dos pequenos. Confira cinco razões convincentes e dicas essenciais neste artigo completo."
 pubDate: "2026-12-22"
-heroImage: "/images/cinco-razoes-pelas-quais-os-acessorios-para-festas-infantis-mudaram-completament.jpg"
+heroImage: "https://images.pexels.com/photos/38009043/pexels-photo-38009043.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aniversário de criança"
   - "decoração de festas infantis"

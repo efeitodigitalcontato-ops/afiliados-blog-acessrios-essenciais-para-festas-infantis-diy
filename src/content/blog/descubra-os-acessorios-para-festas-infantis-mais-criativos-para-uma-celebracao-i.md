@@ -2,7 +2,7 @@
 title: "Descubra os acessórios para festas infantis mais criativos para uma celebração inesquecível"
 description: "Planeje uma festa infantil incrível com nossos acessórios criativos e inesquecíveis. Descubra as melhores opções para tornar o evento mágico!"
 pubDate: "2026-12-22"
-heroImage: "/images/descubra-os-acessorios-para-festas-infantis-mais-criativos-para-uma-celebracao-i.jpg"
+heroImage: "https://images.pexels.com/photos/9740397/pexels-photo-9740397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "decoração infantil"
   - "festa criativa"

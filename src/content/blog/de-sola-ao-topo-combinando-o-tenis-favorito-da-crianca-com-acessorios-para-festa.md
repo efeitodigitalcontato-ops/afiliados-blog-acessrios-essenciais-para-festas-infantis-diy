@@ -2,7 +2,7 @@
 title: "De sola ao topo: combinando o tênis favorito da criança com acessórios para festas infantis temáticos"
 description: "De sola ao topo: combinando o tênis favorito da criança com acessórios para festas infantis temáticos"
 pubDate: "2026-12-22"
-heroImage: "/images/de-sola-ao-topo-combinando-o-tenis-favorito-da-crianca-com-acessorios-para-festa.jpg"
+heroImage: "https://images.pexels.com/photos/36840022/pexels-photo-36840022.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festas-infantis-tematicas"
   - "acessorios-festas-infantis"

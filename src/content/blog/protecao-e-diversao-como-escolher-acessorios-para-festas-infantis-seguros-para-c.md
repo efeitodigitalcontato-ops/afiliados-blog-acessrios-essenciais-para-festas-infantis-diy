@@ -2,7 +2,7 @@
 title: "Proteção e diversão: como escolher acessórios para festas infantis seguros para crianças agitadas"
 description: "Descubra os segredos para escolher acessórios de festa infantil que garantam a segurança e diversão dos pequenos. Saiba como evitar riscos com dicas práticas."
 pubDate: "2026-12-22"
-heroImage: "/images/protecao-e-diversao-como-escolher-acessorios-para-festas-infantis-seguros-para-c.jpg"
+heroImage: "https://images.pexels.com/photos/40910823/pexels-photo-40910823.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festas infantis"
   - "segurança crianças"

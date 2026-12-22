@@ -2,7 +2,7 @@
 title: "Ideias inovadoras de acessórios para festas infantis que vão deixar os convidados boquiabertos"
 description: "Deixe sua festa infantil inesquecível com nossas ideias criativas de acessórios que certamente surpreenderão os convidados. Descubra agora!"
 pubDate: "2026-12-22"
-heroImage: "/images/ideias-inovadoras-de-acessorios-para-festas-infantis-que-vao-deixar-os-convidado.jpg"
+heroImage: "https://images.pexels.com/photos/32370554/pexels-photo-32370554.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Festas Infantis"
   - "Decoração de Eventos"

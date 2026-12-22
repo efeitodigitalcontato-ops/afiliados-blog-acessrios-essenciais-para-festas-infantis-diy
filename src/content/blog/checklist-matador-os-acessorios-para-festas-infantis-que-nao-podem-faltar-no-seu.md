@@ -2,7 +2,7 @@
 title: "Checklist matador: os acessórios para festas infantis que não podem faltar no seu planejamento"
 description: "Planeje perfeitamente o aniversário do seu filho com este checklist detalhado e prático. Descubra os acessórios essenciais para festas infantis que farão a diferença no dia especial deles."
 pubDate: "2026-12-22"
-heroImage: "/images/checklist-matador-os-acessorios-para-festas-infantis-que-nao-podem-faltar-no-seu.jpg"
+heroImage: "https://images.pexels.com/photos/27175450/pexels-photo-27175450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aniversário infantil"
   - "decoração festa criança"

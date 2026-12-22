@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir em kits prontos de acessórios para festas infantis? Nós testamos!"
 description: "Descubra se vale a pena investir em kits prontos para festas infantis. Analise os prós e contras antes de fazer sua escolha."
 pubDate: "2026-12-22"
-heroImage: "/images/sera-que-vale-a-pena-investir-em-kits-prontos-de-acessorios-para-festas-infantis.jpg"
+heroImage: "https://images.pexels.com/photos/10878607/pexels-photo-10878607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festas infantis"
   - "kits de festa prontos"
