@@ -2,7 +2,7 @@
 title: "Transforme a festa do seu filho usando acessórios para festas infantis que viraram febre entre os boleiros mirins"
 description: "Transforme as festas infantis com acessórios que estão fazendo sucesso entre os boleiros mirins. Descubra como escolher o melhor item para deixar sua festa inesquecível."
 pubDate: "2026-12-22"
-heroImage: "/images/transforme-a-festa-do-seu-filho-usando-acessorios-para-festas-infantis-que-virar.jpg"
+heroImage: "https://images.pexels.com/photos/7946798/pexels-photo-7946798.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Acessórios para festa"
   - "Festa infantil futebol"

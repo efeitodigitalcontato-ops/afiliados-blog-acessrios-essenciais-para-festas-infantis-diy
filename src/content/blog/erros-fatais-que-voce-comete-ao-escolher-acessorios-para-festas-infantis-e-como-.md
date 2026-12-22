@@ -2,7 +2,7 @@
 title: "Erros fatais que você comete ao escolher acessórios para festas infantis e como evitá-los"
 description: "Evite erros comuns na escolha dos acessórios certos para festas infantis. Descubra dicas essenciais e critérios de decisão que garantem sucesso."
 pubDate: "2026-12-22"
-heroImage: "/images/erros-fatais-que-voce-comete-ao-escolher-acessorios-para-festas-infantis-e-como-.jpg"
+heroImage: "https://images.pexels.com/photos/10336821/pexels-photo-10336821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fests infantis"
   - "organização festa criança"

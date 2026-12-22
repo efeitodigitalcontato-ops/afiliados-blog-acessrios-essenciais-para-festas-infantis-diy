@@ -2,7 +2,7 @@
 title: "Por que o tênis do aniversariante merece combinar com os melhores acessórios para festas infantis do mercado?"
 description: "Escolha o melhor par de tênis para aniversariantes e os acessórios perfeitos que combinem com eles. Confira nossas dicas práticas sobre como fazer a escolha certa."
 pubDate: "2026-12-22"
-heroImage: "/images/por-que-o-tenis-do-aniversariante-merece-combinar-com-os-melhores-acessorios-par.jpg"
+heroImage: "https://images.pexels.com/photos/32370599/pexels-photo-32370599.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "festa infantil"
   - "tênis infantojuvenil"
