@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "name": "Decoração DIY para Festas Infantis",
+      "slug": "decoracao-diy-festas-infantis",
+      "description": "Descubra ideias criativas e acessórios essenciais de decoração DIY para transformar festas infantis em momentos inesquecíveis.",
+      "subcategories": [
+        {
+          "name": "Enfeites e Arranjos",
+          "slug": "enfeites-e-arranjos",
+          "description": "Aprenda a criar enfeites artesanais e arranjos encantadores para mesas e ambientes de festas.",
+          "articles": [
+            {
+              "title": "Guia Completo sobre Acessórios Essenciais para Festas Infantis DIY: Como Escolher o Melhor para Você",
+              "slug": "guia-completo"
+            }
+          ]
+        },
+        {
+          "name": "Balões e Painéis Criativos",
+          "slug": "baloes-e-paineis-criativos",
+          "description": "Técnicas e acessórios para montar arcos de balões e painéis fotográficos incríveis por conta própria.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Lembrancinhas e Papelaria Personalizada",
+      "slug": "lembrancinhas-e-papelaria-personalizada",
+      "description": "Tudo sobre como criar lembrancinhas marcantes e papelaria criativa para festas infantis feitas em casa.",
+      "subcategories": [
+        {
+          "name": "Lembrancinhas Artesanais",
+          "slug": "lembrancinhas-artesanais",
+          "description": "Ideias de mimos e brindes personalizados para os convidados da festa.",
+          "articles": []
+        },
+        {
+          "name": "Papelaria para Festas",
+          "slug": "papelaria-para-festas",
+          "description": "Moldes, toppers, tags e caixinhas personalizadas para imprimir e montar.",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "name": "Mesa da Festa e Utensílios Práticos",
+      "slug": "mesa-da-festa-e-utensilios-praticos",
+      "description": "Acessórios indispensáveis para compor uma mesa de aniversário infantil bonita, funcional e segura.",
+      "subcategories": [
+        {
+          "name": "Louças e Suportes",
+          "slug": "loucas-e-suportes",
+          "description": "Como escolher bandejas, boleiras e suportes para destacar os doces e o bolo.",
+          "articles": []
+        },
+        {
+          "name": "Descartáveis e Embalagens",
+          "slug": "descartaveis-e-embalagens",
+          "description": "Opções de descartáveis ecológicos e elegantes que facilitam a organização da festa.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
